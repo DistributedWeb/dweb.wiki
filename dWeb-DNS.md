@@ -26,7 +26,7 @@ yarn add @dwebs/dns
 ## API
 
 ```js
-var dWebDNS = require('dweb-dns')()
+var dWebDNS = require('@dwebs/dns')()
 
 // resolve a name: pass the hostname by itself
 dWebDns.dWebResolveAddress('dwebs.io', function (err, key) { ... })
@@ -51,14 +51,14 @@ dWebDns.listCache()
 dWebDns.flushCache()
 
 // configure the DNS-over-HTTPS host used
-var dWebDns = require('dweb-dns')({
+var dWebDns = require('@dwebs/dns')({
   dWebDnsHost: 'dns.google.com',
   dWebDnsHostPath: '/resolve'
 })
 
 // use a persistent fallback cache
 // (this is handy for persistent dns data when offline)
-var dWebDns = require('dweb-dns')({
+var dWebDns = require('@dwebs/dns')({
   persistentCache: {
     read: async (name, err) => {
       // try lookup
