@@ -1,6 +1,6 @@
-dPack# DSiteDB
+A distributed database that reads and writes records on dweb:// websites. 
 
-A distributed database that reads and writes records on dweb:// websites. [How it works](#how-it-works)
+[How it works](#how-it-works)
 
 ## Example
 
