@@ -69,6 +69,3 @@ Note that `@dwebs/resolve` also supports other methods, such as detection of dWe
 1. browsers expect http and https schemes with traditional hostname, not a dWeb key
 2. browsers expect http and https schemes with traditional hostname, no +5 (version) support
 
-## License
-
-[MIT](LICENSE.md)
