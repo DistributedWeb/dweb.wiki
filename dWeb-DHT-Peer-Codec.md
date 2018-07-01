@@ -1,6 +1,6 @@
 # @dwdht/peers
 
-An [abstract-encoding](https://github.com/mafintosh/abstract-encoding) compliant encoder for encoding a list of IPV4 peers to buffers.
+An [dWeb compliant encoder](https://codec.dwebs.io) for encoding a list of IPV4 peers to buffers.
 
 ```
 npm install @dwdht/peers
