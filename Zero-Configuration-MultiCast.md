@@ -77,7 +77,7 @@ var server = http.createServer(function(req, res) {
 		return;
 	}
 
-	res.end('greetings-http is available at http://'+apps.get('hello-http').address);
+	res.end('greetings-http is available at http://'+apps.get('greetings-http').address);
 });
 
 server.listen(0, function() {
