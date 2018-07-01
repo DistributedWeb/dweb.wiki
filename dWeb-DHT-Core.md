@@ -8,11 +8,11 @@ npm install @dwdht/core
 
 ## Usage
 
-First run a bootstrap node
+First run a `dWeb Bootstrap Node`
 
 ``` sh
-npm install -g @dwdht/core
-@dwdht/core --port=10000
+npm install -g @dwdht/bootstrap
+dbootstrap --port=10000
 ```
 
 ``` js
