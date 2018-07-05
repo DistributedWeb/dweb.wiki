@@ -21,14 +21,13 @@ $ dweb-gateway -h
 dweb-gateway
 
 Options:
-  --version     Show version number                                    [boolean]
+  --version     Show version number [boolean]
   --config      Path to JSON config file
-  --port, -p    Port for the dWeb gateway to listen on.               [default: 3000]
+  --port, -p    Port for the dWeb gateway to listen on. [default: 3000]
   --dir, -d     Directory to use as a cache.[string] [default: "~/.dweb-gateway"]
-  --max, -m     Maximum number of vaults to serve at a time.     [default: 20]
-  --maxAge, -M  Number of milliseconds before vaults are removed from the
-                cache.                                         [default: 600000]
-  -h, --help    Show help                                              [boolean]
+  --max, -m     Maximum number of vaults to serve at a time. [default: 20]
+  --maxAge, -M  Number of milliseconds before vaults are removed from the cache. [default: 600000]
+  -h, --help    Show help [boolean]
 ```
 
 You can visit dPack/dWeb vaults through the dWeb gateway using a route like this:
