@@ -107,9 +107,9 @@ dWeb Tower can be used in any web browser, if you use a `browserify` build.
 Through the magic of free hosting, here are some free open dWeb Tower servers!
 For serious applications though, consider deploying your own dWeb Tower instances.
 
-- https://gm-dwp-001.dwebtowers.network (Netherlands)
-- https://fr-dwp-001.dwebtowers.network (Paris)
-- https://ny-dwp-001.dwebtowers.network (New York City)
-- https://ca-dwp-001.dwebtowers.network (San Francisco)
-- https://tx-dwp-001.dwebtowers.network (Dallas)
-- https://sp-dwp-001.dwebtowers.network (Singapore)
+- http://tower1.dwebs.io (Netherlands)
+- http://tower2.dwebs.io (Paris)
+- http://tower3.dwebs.io (New York City)
+- http://tower4.dwebs.io (San Francisco)
+- http://tower5.dwebs.io (Dallas)
+- http://tower6.dwebs.io (Singapore)
